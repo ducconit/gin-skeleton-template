@@ -1,0 +1,7 @@
+/tmp
+/vendor
+
+/.env
+/.env.*
+!/.env.example
+/config.yml
